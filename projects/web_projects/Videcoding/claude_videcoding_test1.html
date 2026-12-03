@@ -3,6 +3,14 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="2026년 한국에서 발생한 AI 해킹 의심 사례를 포함한 개인정보 유출사고를 지도, 건수, 해킹 유형별로 한눈에 보여주는 현황판입니다.">
+<meta name="theme-color" content="#09328d">
+<meta name="color-scheme" content="light">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="개인정보 유출사고 현황판">
+<meta property="og:description" content="2026년 개인정보 유출사고를 지도, 건수, 해킹 유형별로 한눈에 보여주는 현황판">
+<meta name="twitter:card" content="summary">
 <title>AI 해킹 개인정보 유출사고 현황판</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -17,12 +25,12 @@ html{scroll-padding-top:env(safe-area-inset-top,0px)}
 body{margin:0;background:#fff;color:var(--text);font-family:"Nanum Gothic","NanumGothic","나눔고딕","Malgun Gothic",sans-serif;min-height:100vh}
 a{color:var(--main)}
 header{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:16px 28px;border-top:6px solid var(--accent);border-bottom:1px solid var(--line)}
-header h1{margin:0;font-size:1.5rem;letter-spacing:-.5px;color:#333}
-header h1 span{color:#e5252a}
+header .brand{margin:0;font-weight:700;font-size:1.5rem;letter-spacing:-.5px;color:#333}
+header .brand span{color:#e5252a}
 .live{font-size:.82rem;color:var(--sub);display:flex;align-items:center;gap:8px}
 .dot{width:10px;height:10px;border-radius:50%;background:var(--main);animation:blink 1.4s infinite}
 @keyframes blink{50%{opacity:.25}}
-main{display:grid;grid-template-columns:320px 1fr 350px;gap:18px;padding:18px 28px}
+.dmain{display:grid;grid-template-columns:320px 1fr 350px;gap:18px;padding:18px 28px}
 .panel{background:#fff;border:1px solid var(--line);border-radius:6px;padding:18px}
 .panel h2{margin:0 0 14px;font-size:1rem;color:#333;font-weight:700;border-left:4px solid var(--main);padding-left:8px}
 .left,.right{display:flex;flex-direction:column;gap:14px}
@@ -77,21 +85,21 @@ main{display:grid;grid-template-columns:320px 1fr 350px;gap:18px;padding:18px 28
 .sc p{margin:0;color:var(--sub);font-size:.8rem;line-height:1.55}
 .sc small{display:block;margin-top:8px;font-size:.7rem;color:var(--main)}
 @media (max-width:1100px){
-  main{grid-template-columns:1fr 1fr;padding:14px}
+  .dmain{grid-template-columns:1fr 1fr;padding:14px}
   .sec{margin:0 14px 14px}
   .center{grid-column:1/-1;order:-1}
   header{padding:14px}
 }
 @media (max-width:640px){
-  main{grid-template-columns:1fr}
+  .dmain{grid-template-columns:1fr}
   header{flex-direction:column;align-items:flex-start}
-  header h1{font-size:1.15rem}
+  header .brand{font-size:1.15rem}
   .kpi b{font-size:1.6rem}
   .sg{grid-template-columns:1fr}
   #map{max-height:none}
 }
 @media (min-width:1700px){
-  main{grid-template-columns:400px 1fr 430px;padding:24px 48px}
+  .dmain{grid-template-columns:400px 1fr 430px;padding:24px 48px}
   .sec{margin:0 48px 24px}
   .foot{padding:6px 48px 24px}
   .site-foot{padding:18px 48px}
@@ -105,20 +113,21 @@ header nav{display:flex;gap:6px}
 header nav a{padding:8px 14px;color:#333;text-decoration:none;font-weight:700;font-size:.95rem;border-bottom:3px solid transparent}
 header nav a:hover{color:var(--main)}
 header nav a.on{color:var(--accent);border-bottom-color:var(--main)}
-header h1 a{color:inherit;text-decoration:none;display:inline-flex;align-items:center;gap:10px}
+header .brand a{color:inherit;text-decoration:none;display:inline-flex;align-items:center;gap:10px}
 .logo{width:26px;height:30px;flex:none}
-header h1 b{font-weight:inherit}
+header .brand b{font-weight:inherit}
 .view{display:none}.view.on{display:block}
 .dashbar{padding:12px 28px 0}
 .home{position:relative;min-height:calc(100vh - 135px);display:flex;align-items:center;justify-content:center;overflow:hidden;background:linear-gradient(#fff,var(--tint))}
 .hero{position:relative;z-index:1;max-width:1000px;width:100%;padding:32px 28px}
 .eyebrow{color:var(--main);font-weight:700;font-size:.9rem;margin:0 0 10px}
+body{word-break:keep-all;overflow-wrap:break-word}
 .hero-t{font-size:2.6rem;line-height:1.3;margin:0 0 14px;color:#333;font-weight:800}
-.hero-t span{color:#e5252a}
+.hero-t span{color:#e5252a;white-space:nowrap}
 .lead{color:var(--sub);font-size:1.05rem;line-height:1.7;max-width:640px;margin:0 0 24px}
 .why{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:22px}
 .why .panel{background:rgba(255,255,255,.92)}
-.why h3{margin:0 0 6px;font-size:1rem;color:#333}
+.why h2{margin:0 0 6px;font-size:1rem;color:#333;border:0;padding:0}
 .why p{margin:0;font-size:.85rem;line-height:1.6;color:var(--sub)}
 .stats{display:flex;gap:32px;flex-wrap:wrap;margin-bottom:22px}
 .stat b{display:block;font-size:2rem;color:var(--accent);font-variant-numeric:tabular-nums}
@@ -145,15 +154,15 @@ header h1 b{font-weight:inherit}
 .tbl th{background:var(--tint);color:#333}
 @media (max-width:1100px){.dashbar{padding:12px 14px 0}.sgw{padding:14px}.foot{padding:6px 14px 22px}.site-foot{padding:14px}}
 @media (max-width:900px){.why{grid-template-columns:1fr}}
-@media (max-width:640px){.hero-t{font-size:1.8rem}.home{min-height:calc(100vh - 160px)}header nav{margin-left:-14px}header{padding:8px 14px}header nav a{padding:6px 12px}}
+@media (max-width:640px){.hero-t{font-size:clamp(1.5rem,7vw,1.8rem)}.home{min-height:calc(100vh - 160px)}header nav{margin-left:-14px}header{padding:8px 14px}header nav a{padding:6px 12px}}
 
 .sgw{max-width:1200px;gap:28px}
 .sg-hero{background:var(--tint);border:1px solid var(--line);border-radius:6px;padding:36px 28px}
-.sg-hero h2{font-size:2rem;margin:4px 0 6px;color:#333;font-weight:800}
-.sg-hero h2 span{color:#e5252a}
+.sg-hero h1{font-size:2rem;margin:4px 0 6px;color:#333;font-weight:800}
+.sg-hero h1 span{color:#e5252a}
 .meta{list-style:none;padding:0;margin:14px 0 18px;display:flex;gap:6px 22px;flex-wrap:wrap;font-size:.85rem;color:var(--sub)}
 .sh{display:flex;align-items:baseline;gap:10px;margin:0 0 14px;border-bottom:2px solid var(--accent);padding-bottom:6px}
-.sh h3{margin:0;font-size:1.3rem;color:#333}
+.sh h2{margin:0;font-size:1.3rem;color:#333}
 .sh span{color:var(--main);font-weight:700;font-size:.8rem}
 .sh2{border-bottom:1px solid var(--line);margin-top:18px}
 .cgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
@@ -180,24 +189,32 @@ header h1 b{font-weight:inherit}
 .w-s{display:flex;gap:10px}.w-s .bk{width:14%;height:8px}
 .w-b{display:flex;gap:6px}.w-b .bk{width:22%;height:9px}
 @media (max-width:900px){.cgrid{grid-template-columns:1fr}.two{grid-template-columns:1fr}}
+.skip{position:absolute;left:8px;top:-60px;background:#09328d;color:#fff;padding:10px 14px;border-radius:4px;z-index:100}
+.skip:focus{top:8px}
+:focus-visible{outline:3px solid #085de7;outline-offset:2px}
+#content:focus{outline:none}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
+<a class="skip" href="#content">본문 바로가기</a>
 <header>
-  <h1><a href="#home"><svg class="logo" viewBox="0 0 24 28" aria-hidden="true"><path d="M12 1.5 22 5v8.5c0 6-4.3 10.6-10 13C6.3 24.1 2 19.5 2 13.5V5z" fill="#09328d"/><circle cx="12" cy="11.2" r="2.7" fill="#fff"/><path d="M10.9 12.5h2.2l.7 6h-3.6z" fill="#fff"/></svg><b><span>개인정보 유출사고</span> 현황판</b></a></h1>
-  <nav><a href="#style">스타일 가이드</a><a href="#dashboard">현황판</a></nav>
+  <div class="brand"><a href="#home"><svg class="logo" viewBox="0 0 24 28" aria-hidden="true"><path d="M12 1.5 22 5v8.5c0 6-4.3 10.6-10 13C6.3 24.1 2 19.5 2 13.5V5z" fill="#09328d"/><circle cx="12" cy="11.2" r="2.7" fill="#fff"/><path d="M10.9 12.5h2.2l.7 6h-3.6z" fill="#fff"/></svg><b><span>개인정보 유출사고</span> 현황판</b></a></div>
+  <nav aria-label="주 메뉴"><a href="#style">스타일 가이드</a><a href="#dashboard">현황판</a></nav>
 </header>
+<main id="content">
 
 
 <section id="v-home" class="view on">
  <div class="home"><div class="hero">
   <p class="eyebrow">AI 해킹 개인정보 유출사고 현황판 소개</p>
-  <h2 class="hero-t">AI 시대의 <span>개인정보 유출사고</span>,<br>2026년을 한눈에 봅니다</h2>
+  <h1 class="hero-t">AI 시대의 <span>개인정보 유출사고</span>,<br>2026년을 한눈에 봅니다</h1>
   <p class="lead">AI를 활용한 해킹이 의심되는 사고가 이어지면서, 흩어져 있는 공개 정보를 하나의 화면으로 정리할 필요가 생겼습니다. 이 현황판은 2026년 보도·기관 발표를 바탕으로 사고 규모, 지역, 해킹 유형을 보여줍니다.</p>
   <div class="why">
-   <div class="panel"><h3>1. 빨라진 공격</h3><p>2026년 9월 말부터 신한·국민·하나은행 등 금융권에서 연쇄 침해가 이어졌고, AI 도구를 활용한 정황이 제기됐습니다. 다만 AI 활용 여부는 아직 확정되지 않았습니다.</p></div>
-   <div class="panel"><h3>2. 늘어나는 사고</h3><p>개인정보위에 따르면 올해 1~10월 유출신고는 1,019건으로, 작년 전체(447건)의 2배를 넘었습니다.</p></div>
-   <div class="panel"><h3>3. 흩어진 정보</h3><p>사고 정보가 기사와 기관 공지에 흩어져 있어 규모·지역·유형을 한눈에 보기 어렵습니다. 한 화면에서 비교할 수 있도록 정리했습니다.</p></div>
+   <div class="panel"><h2>1. 빨라진 공격</h2><p>2026년 9월 말부터 신한·국민·하나은행 등 금융권에서 연쇄 침해가 이어졌고, AI 도구를 활용한 정황이 제기됐습니다. 다만 AI 활용 여부는 아직 확정되지 않았습니다.</p></div>
+   <div class="panel"><h2>2. 늘어나는 사고</h2><p>개인정보위에 따르면 올해 1~10월 유출신고는 1,019건으로, 작년 전체(447건)의 2배를 넘었습니다.</p></div>
+   <div class="panel"><h2>3. 흩어진 정보</h2><p>사고 정보가 기사와 기관 공지에 흩어져 있어 규모·지역·유형을 한눈에 보기 어렵습니다. 한 화면에서 비교할 수 있도록 정리했습니다.</p></div>
   </div>
   <div class="stats">
    <div class="stat"><b data-v="1019">0</b><span>2026년 1~10월 유출신고(건)</span></div>
@@ -205,7 +222,7 @@ header h1 b{font-weight:inherit}
    <div class="stat"><b id="st3" data-v="25">0</b><span>현황판 수록 사례(건)</span></div>
   </div>
   <div class="cta"><a class="btn p" href="#dashboard">현황판 보기</a><a class="btn o" href="#style">스타일 가이드 보기</a></div>
-  <p class="note">※ 공개된 보도·기관 발표를 정리한 것이며 확정된 수사 결과가 아닙니다. 출처: 개인정보보호위원회 발표 인용(<a href="https://www.coxnews.co.kr/news/articleView.html?idxno=7005" target="_blank" rel="noopener noreferrer">콕스뉴스</a>, 12/1 기준)</p>
+  <p class="note">※ 공개된 보도·기관 발표를 정리한 것이며 확정된 수사 결과가 아닙니다. 출처: 개인정보보호위원회 발표 인용(<a href="https://www.coxnews.co.kr/news/articleView.html?idxno=7005" target="_blank" rel="noopener noreferrer">콕스뉴스<span class="sr"> (새 창)</span></a>, 12/1 기준)</p>
  </div></div>
 </section>
 
@@ -213,22 +230,22 @@ header h1 b{font-weight:inherit}
  <div class="sgw">
   <div class="sg-hero sgs">
    <small class="eyebrow">Responsive Web Project · Style Guide</small>
-   <h2>AI 해킹 <span>개인정보 유출사고</span> 현황판</h2>
+   <h1>AI 해킹 <span>개인정보 유출사고</span> 현황판</h1>
    <ul class="meta"><li>HTML5 · CSS3 · jQuery · GSAP</li><li>Media Query 반응형</li><li>나눔고딕 NanumGothic</li><li>총 3페이지 (홈 · 스타일 가이드 · 현황판)</li></ul>
    <a class="btn p" href="#dashboard">Site View</a>
   </div>
-  <div class="sgs"><div class="sh"><h3>About</h3><span>소개</span></div>
+  <div class="sgs"><div class="sh"><h2>About</h2><span>소개</span></div>
    <p class="gp">2026년 이어진 개인정보 유출사고와 AI 활용이 의심되는 해킹 소식을 한 화면에서 보기 위해 만든 현황판입니다. 한반도 지도, 사고 건수, 해킹 유형을 한눈에 보여주고, 공개된 보도·기관 발표를 근거로 정리합니다.</p></div>
-  <div class="sgs"><div class="sh"><h3>Design Concept</h3><span>디자인 콘셉트</span></div>
+  <div class="sgs"><div class="sh"><h2>Design Concept</h2><span>디자인 콘셉트</span></div>
    <div class="cgrid">
     <div class="cc" style="background:#09328d"><b>신뢰감 있는</b><span>한국 공공기관 사이트처럼 흰 배경과 파랑 계열로 안정감을 줍니다.</span></div>
     <div class="cc" style="background:#085de7"><b>한눈에 보이는</b><span>지도·건수·유형을 3단 구조 한 화면에 배치합니다.</span></div>
     <div class="cc" style="background:#5d92f4"><b>절제된</b><span>색은 최소화하고, 빨강은 핵심 키워드에만 포인트로 씁니다.</span></div>
    </div></div>
-  <div class="sgs"><div class="sh"><h3>Color</h3><span>Main</span></div><div class="sw" id="cm"></div>
+  <div class="sgs"><div class="sh"><h2>Color</h2><span>Main</span></div><div class="sw" id="cm"></div>
    <div class="sh sh2"><span>Others</span></div><div class="sw" id="co"></div>
    <div class="sh sh2"><span>해킹 유형</span></div><div class="sw" id="ct"></div></div>
-  <div class="sgs"><div class="sh"><h3>Typography</h3><span>나눔고딕 NanumGothic</span></div>
+  <div class="sgs"><div class="sh"><h2>Typography</h2><span>나눔고딕 NanumGothic</span></div>
    <div class="ty"><span>Regular 400 · Bold 700 · ExtraBold 800</span>
     <p style="font-size:1.5rem;font-weight:800">한눈에 보는 2026년 개인정보 유출사고</p>
     <p style="font-size:1.1rem;font-weight:700">See the whole picture of 2026 data breaches.</p>
@@ -238,28 +255,28 @@ header h1 b{font-weight:inherit}
    <div class="ty"><span>핵심 수치 · 32px · Bold · #09328d</span><p style="font-size:2rem;font-weight:700;color:var(--accent)">31,898,275</p></div>
    <div class="ty"><span>본문 · 13~14px · Regular · #666</span><p class="gp">사례별 보도 수치를 발생일 순으로 누적한 합계입니다.</p></div>
    <div class="ty"><span>주석 · 12px · Regular · #666</span><p class="note">※ 수치는 보도 시점 기준이며 변동될 수 있습니다.</p></div></div>
-  <div class="sgs"><div class="sh"><h3>Main</h3><span>홈 · 풀화면 소개</span></div>
+  <div class="sgs"><div class="sh"><h2>Main</h2><span>홈 · 풀화면 소개</span></div>
    <div class="two"><ul class="dl"><li>풀화면 1페이지, 상단 메뉴 2개</li><li>제작 계기 3가지 카드</li><li>핵심 수치 카운트업(GSAP)</li><li>현황판·스타일 가이드 이동 버튼</li><li>배경에 한반도 윤곽을 옅게 사용</li></ul>
     <div class="devs"><figure id="wf1"></figure><figure id="wf2"></figure></div></div>
    <p class="note">좌: PC(901px 이상, 카드 3열) · 우: 태블릿(900px 이하, 카드 1열)</p></div>
-  <div class="sgs"><div class="sh"><h3>Sub</h3><span>현황판</span></div>
+  <div class="sgs"><div class="sh"><h2>Sub</h2><span>현황판</span></div>
    <div class="two"><ul class="dl"><li>좌: 사고 건수 · 월별 기록</li><li>중앙: 한반도 지도 · 사례 목록</li><li>우: 해킹 유형 · 유출 원인</li><li>하단: 보안 대응 방법(탭 전환)</li><li>마커 hover 시 사례 말풍선</li></ul>
     <div class="devs"><figure id="wf3"></figure><figure id="wf4"></figure></div></div>
    <p class="note">좌: PC(3단) · 우: 모바일(640px 이하, 지도가 맨 위인 1단)</p></div>
-  <div class="sgs"><div class="sh"><h3>Components</h3><span>컴포넌트 · 반응형 · 모션</span></div>
+  <div class="sgs"><div class="sh"><h2>Components</h2><span>컴포넌트 · 반응형 · 모션</span></div>
    <div class="demo">
     <div class="kpi red"><small>수치 카드</small><b>25</b><em>건</em></div>
     <div class="kpi warn"><small>포인트 수치 카드</small><b>4</b><em>건</em></div>
     <div class="bar"><div class="top"><b>막대 그래프</b><span>3건</span></div><div class="tr"><div class="fl" style="width:70%;background:#085de7"></div></div></div>
-    <p><span class="tag" style="background:#e5252a">AI 에이전트 추정 공격</span><span class="tag" style="background:#085de7">API·웹 취약점 악용</span><span class="tag" style="background:#8392ab">수법 조사 중·미공개</span></p>
-    <div class="tabs"><button class="on" type="button">선택됨</button><button type="button">기본</button></div>
+    <p><span class="tag" style="background:#e5252a">AI 에이전트 추정 공격</span><span class="tag" style="background:#085de7">API·웹 취약점 악용</span><span class="tag" style="background:#8392ab;color:#111">수법 조사 중·미공개</span></p>
+    <div class="tabs"><button class="on" type="button" aria-pressed="true">선택됨</button><button type="button" aria-pressed="false">기본</button></div>
    </div>
-   <table class="tbl"><tr><th>화면 너비</th><th>레이아웃</th></tr>
+   <table class="tbl"><caption class="sr">반응형 기준</caption><tr><th scope="col">화면 너비</th><th scope="col">레이아웃</th></tr>
     <tr><td>1700px 이상</td><td>3단(좌 400 · 중앙 · 우 430), 기본 글자 18px</td></tr>
     <tr><td>1101 ~ 1699px</td><td>3단(좌 320 · 중앙 지도 · 우 350)</td></tr>
     <tr><td>641 ~ 1100px</td><td>지도가 위로 이동, 좌·우 패널 2단</td></tr>
     <tr><td>640px 이하</td><td>1단, 헤더 세로 배치</td></tr></table>
-   <table class="tbl"><tr><th>모션(GSAP)</th><th>효과</th></tr>
+   <table class="tbl"><caption class="sr">모션 기준</caption><tr><th scope="col">모션(GSAP)</th><th scope="col">효과</th></tr>
     <tr><td>패널·카드 등장</td><td>아래에서 위로 페이드인, 0.4~0.6초, 순차(stagger)</td></tr>
     <tr><td>수치</td><td>0부터 카운트업, 1.2~2초, power2.out</td></tr>
     <tr><td>막대·그래프</td><td>너비·높이 확장, 1초</td></tr>
@@ -268,8 +285,9 @@ header h1 b{font-weight:inherit}
 </section>
 
 <div id="v-dash" class="view">
+<h1 class="sr">개인정보 유출사고 현황판</h1>
 <div class="live dashbar"><span class="dot"></span><span id="asof">--</span></div>
-<main>
+<div class="dmain">
   <section class="left">
     <div class="panel">
       <h2>유출 사고 건수 (2026.1.1~12.2)</h2>
@@ -281,7 +299,7 @@ header h1 b{font-weight:inherit}
     <div class="panel">
       <h2>월별 주요 사고 기록 (2026)</h2>
       <div class="yr" id="mo"></div>
-      <p class="note">콕스뉴스 자체 집계 114건(12/1 기준, <a href="https://www.coxnews.co.kr/news/articleView.html?idxno=7005" target="_blank" rel="noopener noreferrer">출처</a>). 개인정보위에 따르면 올해 1~10월 유출신고는 1,019건으로 작년 전체(447건)의 2배를 넘었습니다.</p>
+      <p class="note">콕스뉴스 자체 집계 114건(12/1 기준, <a href="https://www.coxnews.co.kr/news/articleView.html?idxno=7005" target="_blank" rel="noopener noreferrer">출처<span class="sr"> (새 창)</span></a>). 개인정보위에 따르면 올해 1~10월 유출신고는 1,019건으로 작년 전체(447건)의 2배를 넘었습니다.</p>
     </div>
     <div class="panel">
       <h2>개인정보 유출 공공기관 수</h2>
@@ -291,8 +309,8 @@ header h1 b{font-weight:inherit}
   </section>
 
   <section class="center panel">
-    <svg id="map" viewBox="0 0 400 590" aria-label="한반도 지도"></svg>
-    <div id="tip"></div>
+    <svg id="map" viewBox="0 0 400 590" role="group" aria-label="한반도 지도. 2026년 유출 사고가 확인된 서울, 부산, 세종, 전남 나주를 표시합니다. 자세한 내용은 아래 사례 목록을 참고하세요."></svg>
+    <div id="tip" role="tooltip"></div>
     <ul class="cases" id="cases"></ul>
   </section>
 
@@ -308,16 +326,17 @@ header h1 b{font-weight:inherit}
       <p class="note">2022~2026년 처분 완료 기준. 유출 개인정보 총 784만여 건.</p>
     </div>
   </section>
-</main>
+</div>
 <section class="panel sec">
   <h2>AI 해킹 보안 대응 방법</h2>
-  <div class="tabs"><button class="on" data-k="org">기관·기업</button><button data-k="user">개인·이용자</button></div>
+  <div class="tabs" role="group" aria-label="보안 대응 방법 대상 선택"><button class="on" type="button" data-k="org" aria-pressed="true">기관·기업</button><button type="button" data-k="user" aria-pressed="false">개인·이용자</button></div>
   <div class="sg" id="sg"></div>
   <p class="note">“전문가 제언”은 보도된 전문가 발언, “일반 수칙”은 통용되는 보안 권고, “사례 기반”은 위 사고 사례에서 도출한 조치입니다. 개별 상황에 대한 보안·법률 자문이 아닙니다.</p>
 </section>
 <p class="foot"><span>기간: 2026.1.1~12.2 · 2026년에 발생한 주요 해킹 사고 기준(2025년 이전 발생·업무 과실 유출 제외)</span><span>출처는 각 사례의 링크 참조 · 수치는 보도 시점 기준이며 변동될 수 있습니다.</span></p>
 </div>
-<footer class="site-foot"><p>Copyright ©itisit2022 <span id="yr">2026</span> All rights reserved.</p></footer>
+</main>
+<footer class="site-foot"><p>Copyright © <span id="cy">2026</span> All rights reserved.</p></footer>
 
 <script>
 $(function(){
@@ -325,7 +344,7 @@ $(function(){
   var API_URL='';
 
   var CX='https://www.coxnews.co.kr/news/articleView.html?idxno=7005',KM='https://www.kmib.co.kr/article/20261002500562';
-  var TYPES={ai:{n:'AI 에이전트 추정 공격',c:'#e5252a'},api:{n:'API·웹 취약점 악용',c:'#085de7'},key:{n:'인증키·계정 탈취',c:'#5d92f4'},ran:{n:'랜섬웨어',c:'#4a5568'},mal:{n:'악성코드 삽입',c:'#6b778c'},unk:{n:'수법 조사 중·미공개',c:'#8392ab'}};
+  var TYPES={ai:{n:'AI 에이전트 추정 공격',c:'#e5252a'},api:{n:'API·웹 취약점 악용',c:'#085de7'},key:{n:'인증키·계정 탈취',c:'#5d92f4',d:1},ran:{n:'랜섬웨어',c:'#4a5568'},mal:{n:'악성코드 삽입',c:'#6b778c'},unk:{n:'수법 조사 중·미공개',c:'#8392ab',d:1}};
   var REG={'서울':[126.98,37.57],'부산':[129.07,35.18],'전남(나주)':[126.71,35.02],'세종':[127.29,36.48]};
   var DATA={asOf:'2026-12-02',period:'2026.1.1 ~ 12.2',
     cases:[
@@ -403,8 +422,8 @@ $(function(){
       var x=X(ll[0]),y=Y(ll[1]);pos[name]={x:x,y:y};
       var c=el('circle',{'class':'mk',cx:x,cy:y,r:3});svg.appendChild(c);
       gsap.to(c,{attr:{r:4+Math.log10(o.v+1)*2.6},duration:.9,delay:.6});
-      var h=el('circle',{'class':'hit',cx:x,cy:y,r:18});svg.appendChild(h);
-      $(h).on('mouseenter mousemove click',function(e){showTip(name,o,e)}).on('mouseleave',hideTip);
+      var h=el('circle',{'class':'hit',cx:x,cy:y,r:18,tabindex:0,role:'button','aria-label':name+' 사고 '+o.n+'건, 사례 보기'});svg.appendChild(h);
+      $(h).on('mouseenter mousemove click',function(e){showTip(name,o,e)}).on('mouseleave blur',hideTip).on('focus',function(){var r=this.getBoundingClientRect();showTip(name,o,{clientX:r.right,clientY:r.top})}).on('keydown',function(e){if(e.key==='Escape')hideTip()});
       var t=el('text',{'class':'lbl',x:x+(name==='서울'?-8:12),y:y+(name==='서울'?-12:4),'text-anchor':name==='서울'?'end':'start'});
       t.textContent=name+' '+o.n+'건';svg.appendChild(t);
     });
@@ -413,7 +432,7 @@ $(function(){
     var asc=cs.slice().sort(function(a,b){return a.d>b.d?1:(a.d<b.d?-1:0)}),run=0;$.each(asc,function(i,c){run+=c.v;c.cum=run});
     var sorted=cs.slice().sort(function(a,b){return a.d<b.d?1:-1});
     $('#cases').html(sorted.map(function(c,i){
-      return '<li data-r="'+c.r+'"><span class="tag" style="background:'+TYPES[c.t].c+'">'+TYPES[c.t].n+'</span><b>'+c.n+'</b> · '+c.r+' · <span class="n">'+(c.v>=10000?'약 '+fmt(c.v):fmt(c.v))+c.u+'</span><small>'+c.d.slice(5)+' · '+c.note+' · <b style="color:var(--main)">누적 '+fmt(c.cum)+'</b> · <a href="'+c.url+'" target="_blank" rel="noopener noreferrer">'+c.s+'</a></small></li>'}).join(''));
+      return '<li data-r="'+c.r+'"><span class="tag" style="background:'+TYPES[c.t].c+';color:'+(TYPES[c.t].d?'#111':'#fff')+'">'+TYPES[c.t].n+'</span><b>'+c.n+'</b> · '+c.r+' · <span class="n">'+(c.v>=10000?'약 '+fmt(c.v):fmt(c.v))+c.u+'</span><small>'+c.d.slice(5)+' · '+c.note+' · <b style="color:var(--main)">누적 '+fmt(c.cum)+'</b> · <a href="'+c.url+'" target="_blank" rel="noopener noreferrer">'+c.s+'<span class="sr"> (새 창)</span></a></small></li>'}).join(''));
 
     // 유형별 막대
     var tc={};$.each(cs,function(i,c){(tc[c.t]=tc[c.t]||{n:0,v:0});tc[c.t].n++;tc[c.t].v+=c.v});
@@ -448,7 +467,7 @@ $(function(){
       ping($(li).data('r'));
     }
     $('#cases').on('click','li',function(e){if(!$(e.target).is('a'))hl(this)});
-    setInterval(function(){var $l=$('#cases li');hl($l.eq(idx++%$l.length)[0])},3200);
+    if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches)setInterval(function(){var $l=$('#cases li');hl($l.eq(idx++%$l.length)[0])},3200);
   }
   var shown={};
   function cnt(sel,v){var o={v:0};gsap.to(o,{v:v,duration:1.8,ease:'power2.out',onUpdate:function(){$(sel).text(fmt(o.v))}})}
@@ -479,9 +498,10 @@ $(function(){
     $.each(SEC[k],function(i,s){$g.append('<div class="sc"><h3><i>'+(i+1)+'</i>'+s[0]+'</h3><p>'+s[1]+'</p><small>'+s[2]+'</small></div>')});
     gsap.from('#sg .sc',{y:16,opacity:0,duration:.4,stagger:.05});
   }
-  $('#v-dash .tabs').on('click','button',function(){$('#v-dash .tabs button').removeClass('on');$(this).addClass('on');renderSec($(this).data('k'))});
+  $('#v-dash .tabs').on('click','button',function(){$('#v-dash .tabs button').removeClass('on').attr('aria-pressed','false');$(this).addClass('on').attr('aria-pressed','true');renderSec($(this).data('k'))});
   renderSec('org');
 
+  var RM=window.matchMedia('(prefers-reduced-motion: reduce)').matches;if(RM)gsap.globalTimeline.timeScale(50);
   var VIEWS={home:'#v-home',style:'#v-style',dashboard:'#v-dash'},drawn=false,styled=false;
     $('#st3').attr('data-v',DATA.cases.length);
   function chip(n,h,r,big){return '<div class="swc'+(big?' big':'')+'"><i style="background:'+h+'"></i><b>'+n+'</b><span>'+h.toUpperCase()+'</span><small>'+r+'</small></div>'}
@@ -495,14 +515,15 @@ $(function(){
     $('#cm').html([['강조','#09328d','핵심 수치·선택 상태'],['메인','#085de7','마커·그래프·링크'],['서브 1·2','#5d92f4','보조 그래프·구분선'],['배경','#ffffff','페이지·패널 바탕'],['본문 글자','#333333','제목·본문']].map(function(c){return chip(c[0],c[1],c[2],1)}).join(''));
     $('#co').html([['포인트','#e5252a','“개인정보 유출사고”, AI 에이전트 추정'],['보조 글자','#666666','설명·주석'],['테두리','#d5deee','패널·구분선'],['연한 면','#f3f7fe','카드 바탕']].map(function(c){return chip(c[0],c[1],c[2])}).join(''));
     $('#ct').html($.map(TYPES,function(T){return chip(T.n,T.c,'해킹 유형 구분')}).join(''));
-    $('#wf1').html('<div class="dev pc">'+wfH('g3')+'</div>');$('#wf2').html('<div class="dev tab">'+wfH('g1')+'</div>');
-    $('#wf3').html('<div class="dev pc">'+wfD(1)+'</div>');$('#wf4').html('<div class="dev mob">'+wfD(0)+'</div>');
+    $('#wf1').html('<div class="dev pc" role="img" aria-label="홈 화면 구성도(PC)">'+wfH('g3')+'</div>');$('#wf2').html('<div class="dev tab" role="img" aria-label="홈 화면 구성도(태블릿)">'+wfH('g1')+'</div>');
+    $('#wf3').html('<div class="dev pc" role="img" aria-label="현황판 화면 구성도(PC)">'+wfD(1)+'</div>');$('#wf4').html('<div class="dev mob" role="img" aria-label="현황판 화면 구성도(모바일)">'+wfD(0)+'</div>');
   }
   function go(){
     var h=(location.hash||'#home').slice(1);if(!VIEWS[h])h='home';
     $('.view').removeClass('on');$(VIEWS[h]).addClass('on');
-    $('header nav a').removeClass('on').filter('[href="#'+h+'"]').addClass('on');
+    $('header nav a').removeClass('on').removeAttr('aria-current').filter('[href="#'+h+'"]').addClass('on').attr('aria-current','page');
     window.scrollTo(0,0);
+    document.title=({home:'개인정보 유출사고 현황판 | AI 해킹 소개',style:'스타일 가이드 | 개인정보 유출사고 현황판',dashboard:'현황판 | 개인정보 유출사고 현황판'})[h];
     if(h==='home'){
       gsap.from('.hero > *',{y:24,opacity:0,duration:.6,stagger:.08});
       $('.stat b').each(function(){var $b=$(this),o={v:0};gsap.to(o,{v:+$b.attr('data-v'),duration:1.4,delay:.5,ease:'power2.out',onUpdate:function(){$b.text(fmt(o.v))}})});
@@ -512,8 +533,9 @@ $(function(){
     }else if(!drawn){drawn=true;loadData(render)}
     else gsap.from('#v-dash .panel',{y:16,opacity:0,duration:.4,stagger:.06});
   }
-  $('#yr').text(new Date().getFullYear());
-  $(window).on('hashchange',go);go();
+  $('#cy').text(new Date().getFullYear());
+  $(window).on('hashchange',function(){go();$('#content').attr('tabindex','-1').trigger('focus')});go();
+  $('.skip').on('click',function(e){e.preventDefault();$('#content').attr('tabindex','-1').trigger('focus')});
   $(window).on('scroll',function(){$('header').toggleClass('scrolled',window.scrollY>4)}).trigger('scroll');
 });
 </script>
