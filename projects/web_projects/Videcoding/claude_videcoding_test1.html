@@ -10,6 +10,9 @@
 <meta property="og:locale" content="ko_KR">
 <meta property="og:title" content="개인정보 유출사고 현황판">
 <meta property="og:description" content="2026년 개인정보 유출사고를 지도, 건수, 해킹 유형별로 한눈에 보여주는 현황판">
+<meta property="og:site_name" content="개인정보 유출사고 현황판">
+<meta property="og:url" content="https://itisit.github.io/portfolio/projects/web_projects/Videcoding/claude_videcoding_test1.html">
+<link rel="canonical" href="https://itisit.github.io/portfolio/projects/web_projects/Videcoding/claude_videcoding_test1.html">
 <meta name="twitter:card" content="summary">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 28'%3E%3Cpath d='M12 1.5 22 5v8.5c0 6-4.3 10.6-10 13C6.3 24.1 2 19.5 2 13.5V5z' fill='%2309328d'/%3E%3C/svg%3E">
 <title>AI 해킹 개인정보 유출사고 현황판</title>
@@ -176,6 +179,7 @@ body{word-break:keep-all;overflow-wrap:anywhere}
 .dl{margin:0;padding-left:18px;font-size:.85rem;line-height:1.9;color:var(--sub)}
 .devs{display:flex;gap:24px;flex-wrap:wrap;align-items:flex-end}
 .devs figure{margin:0}
+.devs figure:first-child{flex:1 1 300px;max-width:430px;min-width:0}
 .dev{border:2px solid #333;border-radius:10px;background:#fff;overflow:hidden;box-shadow:0 6px 18px rgba(9,50,141,.15)}
 .dev.pc{width:min(100%,430px);aspect-ratio:16/10}.dev.tab{width:210px;aspect-ratio:3/4}.dev.mob{width:130px;aspect-ratio:9/18}
 .wf{height:100%;padding:0 8px 8px;display:flex;flex-direction:column;gap:6px;border-top:3px solid var(--accent)}
@@ -234,9 +238,9 @@ button:disabled{opacity:.4;cursor:default}
 .wz-s{border:0;margin:0;padding:0;min-width:0}
 .wz-s[hidden]{display:none}
 .wz-s legend,.wz-s>label{font-weight:700;color:#333;font-size:.95rem;display:block;margin-bottom:10px;padding:0}
-.wz-s select{font:inherit;padding:8px;border:1px solid var(--line);border-radius:4px;width:100%;max-width:420px;color:#333;background:#fff}
-.wz-s .ck{display:flex;gap:8px;align-items:flex-start;font-size:.9rem;font-weight:400;color:#333;margin:8px 0}
-.wz-s .ck input{margin-top:3px;width:18px;height:18px;accent-color:var(--accent)}
+.wz-s select,.demo select{font:inherit;padding:8px;border:1px solid var(--line);border-radius:4px;width:100%;max-width:420px;color:#333;background:#fff}
+.ck{display:flex;gap:8px;align-items:flex-start;font-size:.9rem;font-weight:400;color:#333;margin:8px 0}
+.ck input{margin-top:3px;width:18px;height:18px;accent-color:var(--accent)}
 .wz-n{display:flex;gap:8px;margin-top:16px}
 #res ol{padding-left:20px;margin:0 0 12px}
 #res li{margin-bottom:10px;font-size:.88rem;color:var(--sub);line-height:1.6}
@@ -245,6 +249,11 @@ button:disabled{opacity:.4;cursor:default}
 @media (max-width:1100px){.flt{margin:12px 14px 0}}
 @media (max-width:640px){.rs .sh>span{order:3;flex:1 0 100%}.rs .sh h2{white-space:nowrap}}
 @media (min-width:1700px){.flt{margin:12px 48px 0}}
+.rail{display:flex;gap:5px;flex:1;min-height:0}
+.rail .cd{flex:0 0 38%;min-height:0}.rail .cd.half{flex-basis:20%}
+.dev.mob .rail .cd{flex-basis:78%}
+.stp{display:flex;gap:4px}.stp .bk{flex:1;height:4px}
+.demo+.demo{margin-top:16px}
 </style>
 </head>
 <body>
@@ -254,6 +263,7 @@ button:disabled{opacity:.4;cursor:default}
   <nav aria-label="주 메뉴"><a href="#style">스타일 가이드</a><a href="#dashboard">현황판</a><a href="#remedy">소송·보상</a></nav>
 </header>
 <main id="content">
+<noscript><p class="note" style="padding:16px 28px">이 사이트는 JavaScript가 켜져 있어야 지도, 사례 목록, 기간 필터를 볼 수 있습니다.</p></noscript>
 
 
 <section id="v-home" class="view on">
@@ -272,7 +282,7 @@ button:disabled{opacity:.4;cursor:default}
    <div class="stat"><b id="st3" data-v="25">0</b><span>현황판 수록 사례(건)</span></div>
   </div>
   <div class="cta"><a class="btn p" href="#dashboard">현황판 보기</a><a class="btn o" href="#remedy">소송·보상 사례 보기</a><a class="btn o" href="#style">스타일 가이드 보기</a></div>
-  <p class="note">※ 공개된 보도·기관 발표를 정리한 것이며 확정된 수사 결과가 아닙니다. 출처: 개인정보보호위원회 발표 인용(<a href="https://www.coxnews.co.kr/news/articleView.html?idxno=7005" target="_blank" rel="noopener noreferrer">콕스뉴스<span class="sr"> (새 창)</span></a>, 12/1 기준)</p>
+  <p class="note">※ 공개된 보도·기관 발표를 정리한 것이며 확정된 수사 결과가 아닙니다. 출처: 개인정보보호위원회 발표 인용(<a href="https://www.coxnews.co.kr/news/articleView.html?idxno=7005" target="_blank" rel="noopener noreferrer">콕스뉴스<span class="sr"> (새 창)</span></a>, 12/4 기준)</p>
  </div></div>
 </section>
 
@@ -285,7 +295,7 @@ button:disabled{opacity:.4;cursor:default}
    <a class="btn p" href="#dashboard">Site View</a>
   </div>
   <div class="sgs"><div class="sh"><h2>About</h2><span>소개</span></div>
-   <p class="gp">2026년 이어진 개인정보 유출사고와 AI 활용이 의심되는 해킹 소식을 한 화면에서 보기 위해 만든 현황판입니다. 한반도 지도, 사고 건수, 해킹 유형을 한눈에 보여주고, 공개된 보도·기관 발표를 근거로 정리합니다.</p></div>
+   <p class="gp">2026년 이어진 개인정보 유출사고와 AI 활용이 의심되는 해킹 소식을 한 화면에서 보기 위해 만든 현황판입니다. 한반도 지도, 사고 건수, 해킹 유형을 한눈에 보여주고, 공개된 보도·기관 발표를 근거로 정리합니다. 발표 피드백을 반영해 사고 발생 기간 선택, 실제 소송·보상 사례, 접수 안내 기능을 더했습니다.</p></div>
   <div class="sgs"><div class="sh"><h2>Design Concept</h2><span>디자인 콘셉트</span></div>
    <div class="cgrid">
     <div class="cc" style="background:#09328d"><b>신뢰감 있는</b><span>한국 공공기관 사이트처럼 흰 배경과 파랑 계열로 안정감을 줍니다.</span></div>
@@ -302,7 +312,7 @@ button:disabled{opacity:.4;cursor:default}
     <p style="font-size:1rem">흩어진 정보를 하나의 화면으로 정리합니다.</p></div>
    <div class="ty"><span>페이지 제목 · 24px · Bold · #333</span><p style="font-size:1.5rem;font-weight:700">AI 해킹 <em>개인정보 유출사고</em> 현황판</p></div>
    <div class="ty"><span>패널 제목 · 16px · Bold · #333</span><p style="font-size:1rem;font-weight:700">해킹 유형별 현황</p></div>
-   <div class="ty"><span>핵심 수치 · 32px · Bold · #09328d</span><p style="font-size:2rem;font-weight:700;color:var(--accent)">31,898,275</p></div>
+   <div class="ty"><span>핵심 수치 · 32px · Bold · #09328d</span><p style="font-size:2rem;font-weight:700;color:var(--accent)">32,022,717</p></div>
    <div class="ty"><span>본문 · 13~14px · Regular · #666</span><p class="gp">사례별 보도 수치를 발생일 순으로 누적한 합계입니다.</p></div>
    <div class="ty"><span>주석 · 12px · Regular · #666</span><p class="note">※ 수치는 보도 시점 기준이며 변동될 수 있습니다.</p></div></div>
   <div class="sgs"><div class="sh"><h2>Main</h2><span>홈 · 풀화면 소개</span></div>
@@ -310,27 +320,55 @@ button:disabled{opacity:.4;cursor:default}
     <div class="devs"><figure id="wf1"></figure><figure id="wf2"></figure></div></div>
    <p class="note">좌: PC(901px 이상, 카드 3열) · 우: 태블릿(900px 이하, 카드 1열)</p></div>
   <div class="sgs"><div class="sh"><h2>Sub</h2><span>현황판</span></div>
-   <div class="two"><ul class="dl"><li>좌: 사고 건수 · 월별 기록</li><li>중앙: 한반도 지도 · 사례 목록</li><li>우: 해킹 유형 · 유출 원인</li><li>하단: 보안 대응 방법(탭 전환)</li><li>마커 hover 시 사례 말풍선</li></ul>
+   <div class="two"><ul class="dl"><li>상단: 사고 발생 기간 선택(직접 입력 · 분기 버튼)</li><li>좌: 사고 건수 · 월별 기록</li><li>중앙: 한반도 지도 · 사례 목록</li><li>우: 해킹 유형 · 유출 원인</li><li>하단: 보안 대응 방법(탭 전환)</li><li>마커 hover 시 사례 말풍선</li></ul>
     <div class="devs"><figure id="wf3"></figure><figure id="wf4"></figure></div></div>
    <p class="note">좌: PC(3단) · 우: 모바일(640px 이하, 지도가 맨 위인 1단)</p></div>
+  <div class="sgs"><div class="sh"><h2>Sub 2</h2><span>소송·보상</span></div>
+   <div class="two"><ul class="dl"><li>실제 소송·보상 사례를 카드 슬라이더로 제공</li><li>스와이프 · 이전/다음 버튼 · 진행 막대 (세로 스크롤을 가로 이동으로 바꾸지 않음)</li><li>접수 도우미 4단계: 사고 선택 → 피해 확인 → 증빙 준비 → 접수 경로</li><li>입력 내용은 서버로 전송·저장하지 않음</li></ul>
+    <div class="devs"><figure id="wf5"></figure><figure id="wf6"></figure></div></div>
+   <p class="note">좌: PC · 우: 모바일(카드 폭 86%, 다음 카드가 살짝 보여 넘길 수 있음을 알림)</p></div>
   <div class="sgs"><div class="sh"><h2>Components</h2><span>컴포넌트 · 반응형 · 모션</span></div>
    <div class="demo">
     <div class="kpi red"><small>수치 카드</small><b>25</b><em>건</em></div>
     <div class="kpi warn"><small>포인트 수치 카드</small><b>4</b><em>건</em></div>
     <div class="bar"><div class="top"><b>막대 그래프</b><span>3건</span></div><div class="tr"><div class="fl" style="width:70%;background:#085de7"></div></div></div>
-    <p><span class="tag" style="background:#e5252a">AI 에이전트 추정 공격</span><span class="tag" style="background:#085de7">API·웹 취약점 악용</span><span class="tag" style="background:#8392ab;color:#111">수법 조사 중·미공개</span></p>
+    <p><span class="tag" style="background:#e5252a">AI 에이전트 추정 공격</span><span class="tag" style="background:#085de7">API·웹 취약점 악용</span><span class="tag" style="background:#6b778c">수법 조사 중·미공개</span></p>
     <div class="tabs"><button class="on" type="button" aria-pressed="true">선택됨</button><button type="button" aria-pressed="false">기본</button></div>
+   </div>
+   <div class="demo">
+    <div class="frow"><label>시작일 <input type="date" value="2026-10-01"></label><span aria-hidden="true">~</span><label>종료일 <input type="date" value="2026-12-02"></label></div>
+    <div class="pre" role="group" aria-label="기간 버튼 예시"><button type="button" class="on" aria-pressed="true">4분기</button><button type="button" aria-pressed="false">최근 30일</button></div>
+    <div class="card" style="margin-top:14px"><span class="tag" style="background:#085de7">집단소송</span><h3>슬라이드 카드</h3><p class="fig">핵심 수치 한 줄</p><p>설명은 두세 줄로 간결하게 적습니다.</p><small>날짜 · 출처</small></div>
+    <ol class="steps"><li class="on">사고 선택</li><li>피해 확인</li><li>증빙 준비</li></ol>
+    <label class="ck"><input type="checkbox"> 체크박스 항목</label>
+    <select aria-label="셀렉트 예시"><option>셀렉트 항목</option></select>
    </div>
    <table class="tbl"><caption class="sr">반응형 기준</caption><tr><th scope="col">화면 너비</th><th scope="col">레이아웃</th></tr>
     <tr><td>1700px 이상</td><td>3단(좌 400 · 중앙 · 우 430), 기본 글자 18px</td></tr>
     <tr><td>1101 ~ 1699px</td><td>3단(좌 320 · 중앙 지도 · 우 350)</td></tr>
     <tr><td>641 ~ 1100px</td><td>지도가 위로 이동, 좌·우 패널 2단</td></tr>
-    <tr><td>640px 이하</td><td>1단, 헤더 세로 배치</td></tr></table>
+    <tr><td>900px 이하</td><td>홈 카드·콘셉트 카드 3열 → 1열</td></tr>
+    <tr><td>640px 이하</td><td>1단, 헤더 세로 배치, 소송·보상 카드 폭 86%</td></tr></table>
    <table class="tbl"><caption class="sr">모션 기준</caption><tr><th scope="col">모션(GSAP)</th><th scope="col">효과</th></tr>
     <tr><td>패널·카드 등장</td><td>아래에서 위로 페이드인, 0.4~0.6초, 순차(stagger)</td></tr>
     <tr><td>수치</td><td>0부터 카운트업, 1.2~2초, power2.out</td></tr>
     <tr><td>막대·그래프</td><td>너비·높이 확장, 1초</td></tr>
-    <tr><td>지도 마커</td><td>크기 확대 후 사례 순환 시 파동(ping) 1.6초</td></tr></table></div>
+    <tr><td>지도 마커</td><td>크기 확대 후 사례 순환 시 파동(ping) 1.6초</td></tr>
+    <tr><td>슬라이드 카드</td><td>scroll-snap 좌우 이동, 버튼은 한 장씩 스무스 스크롤</td></tr>
+    <tr><td>접수 단계 전환</td><td>옆에서 30px 슬라이드 + 페이드, 0.35초</td></tr>
+    <tr><td>기간 변경</td><td>수치 재계산 1초, 사례 목록 순차 등장(0.025초 간격)</td></tr>
+    <tr><td>동작 줄이기</td><td>OS 설정 시 애니메이션 단축, 자동 강조 순환 중지</td></tr></table></div>
+  <div class="sgs"><div class="sh"><h2>Accessibility</h2><span>웹접근성</span></div>
+   <table class="tbl"><caption class="sr">웹접근성 적용 기준</caption><tr><th scope="col">항목</th><th scope="col">적용 내용</th></tr>
+    <tr><td>구조</td><td>페이지마다 h1 하나, main·nav·footer 랜드마크, 본문 바로가기 링크</td></tr>
+    <tr><td>키보드</td><td>버튼·링크·지도 마커 Tab 이동, 3px 파랑 포커스 윤곽, Esc로 말풍선 닫기</td></tr>
+    <tr><td>명도 대비</td><td>본문 #333·#666은 흰 배경 4.5:1 이상, 밝은 라벨 위에는 어두운 글자</td></tr>
+    <tr><td>움직임</td><td>“동작 줄이기” 설정 존중, 자동 강조 순환은 일시정지 버튼 제공</td></tr>
+    <tr><td>대체 정보</td><td>지도와 같은 정보를 사례 목록이 제공, 도형·화면 구성도에 대체 텍스트</td></tr>
+    <tr><td>입력 양식</td><td>모든 입력에 label, 오류·상태 안내는 role="status"로 낭독</td></tr>
+    <tr><td>외부 링크</td><td>새 창으로 열리는 링크에 “(새 창)” 안내</td></tr></table></div>
+  <div class="sgs"><div class="sh"><h2>Content Rules</h2><span>콘텐츠 원칙</span></div>
+   <ul class="dl"><li>모든 사례에 출처 링크를 달고, 수치는 보도 시점 기준으로 표기합니다.</li><li>AI 활용은 확정되지 않았으면 “추정”으로 표기하고, 빨강은 핵심 키워드에만 씁니다.</li><li>합계는 보도 수치를 단순 합산한 값이며 단위 혼재·중복 가능성을 함께 밝힙니다.</li><li>소송·보상 정보는 법률 자문이 아니며, 실제 접수는 공식 창구에서 진행합니다.</li></ul></div>
  </div>
 </section>
 
@@ -381,18 +419,18 @@ button:disabled{opacity:.4;cursor:default}
 <form class="flt" id="flt" aria-label="사고 발생 기간 선택">
  <fieldset><legend>사고 발생 기간 선택</legend>
   <div class="frow">
-   <label>시작일 <input type="date" id="d1" value="2026-01-01" min="2026-01-01" max="2026-12-02"></label>
+   <label>시작일 <input type="date" id="d1" value="2026-01-01" min="2026-01-01" max="2026-12-06"></label>
    <span aria-hidden="true">~</span>
-   <label>종료일 <input type="date" id="d2" value="2026-12-02" min="2026-01-01" max="2026-12-02"></label>
+   <label>종료일 <input type="date" id="d2" value="2026-12-06" min="2026-01-01" max="2026-12-06"></label>
    <button type="button" id="dreset">초기화</button>
   </div>
   <div class="pre" role="group" aria-label="기간 바로 선택">
-   <button type="button" data-a="2026-01-01" data-b="2026-12-02" aria-pressed="true" class="on">전체</button>
+   <button type="button" data-a="2026-01-01" data-b="2026-12-06" aria-pressed="true" class="on">전체</button>
    <button type="button" data-a="2026-01-01" data-b="2026-03-31" aria-pressed="false">1분기</button>
    <button type="button" data-a="2026-04-01" data-b="2026-06-30" aria-pressed="false">2분기</button>
    <button type="button" data-a="2026-07-01" data-b="2026-09-30" aria-pressed="false">3분기</button>
-   <button type="button" data-a="2026-10-01" data-b="2026-12-02" aria-pressed="false">4분기</button>
-   <button type="button" data-a="2026-11-03" data-b="2026-12-02" aria-pressed="false">최근 30일</button>
+   <button type="button" data-a="2026-10-01" data-b="2026-12-06" aria-pressed="false">4분기</button>
+   <button type="button" data-a="2026-11-07" data-b="2026-12-06" aria-pressed="false">최근 30일</button>
   </div>
  </fieldset>
  <p id="fstat" class="note" role="status" aria-live="polite"></p>
@@ -409,7 +447,7 @@ button:disabled{opacity:.4;cursor:default}
     <div class="panel">
       <h2>월별 주요 사고 기록 (2026)</h2>
       <div class="yr" id="mo"></div>
-      <p class="note">콕스뉴스 자체 집계 114건(12/1 기준, <a href="https://www.coxnews.co.kr/news/articleView.html?idxno=7005" target="_blank" rel="noopener noreferrer">출처<span class="sr"> (새 창)</span></a>). 개인정보위에 따르면 올해 1~10월 유출신고는 1,019건으로 작년 전체(447건)의 2배를 넘었습니다. 선택한 기간 밖의 달은 흐리게 표시됩니다.</p>
+      <p class="note">콕스뉴스 자체 집계 128건(12/4 기준, <a href="https://www.coxnews.co.kr/news/articleView.html?idxno=7005" target="_blank" rel="noopener noreferrer">출처<span class="sr"> (새 창)</span></a>). 개인정보위에 따르면 올해 1~10월 유출신고는 1,019건으로 작년 전체(447건)의 2배를 넘었습니다. 선택한 기간 밖의 달은 흐리게 표시됩니다.</p>
     </div>
     <div class="panel">
       <h2>개인정보 유출 공공기관 수</h2>
@@ -444,10 +482,10 @@ button:disabled{opacity:.4;cursor:default}
   <div class="sg" id="sg"></div>
   <p class="note">“전문가 제언”은 보도된 전문가 발언, “일반 수칙”은 통용되는 보안 권고, “사례 기반”은 위 사고 사례에서 도출한 조치입니다. 개별 상황에 대한 보안·법률 자문이 아닙니다.</p>
 </section>
-<p class="foot"><span>기간: 2026.1.1~12.2 · 2026년에 발생한 주요 해킹 사고 기준(2025년 이전 발생·업무 과실 유출 제외)</span><span>출처는 각 사례의 링크 참조 · 수치는 보도 시점 기준이며 변동될 수 있습니다.</span></p>
+<p class="foot"><span>기간: 2026.1.1~12.6 · 2026년에 발생한 주요 해킹 사고 기준(2025년 이전 발생·업무 과실 유출 제외)</span><span>출처는 각 사례의 링크 참조 · 수치는 보도 시점 기준이며 변동될 수 있습니다.</span></p>
 </div>
 </main>
-<footer class="site-foot"><p>Copyright ©itisit2022 <span id="cy">2026</span> All rights reserved.</p></footer>
+<footer class="site-foot"><p>Copyright © <span id="cy">2026</span> All rights reserved.</p></footer>
 
 <script>
 $(function(){
@@ -455,9 +493,9 @@ $(function(){
   var API_URL='';
 
   var CX='https://www.coxnews.co.kr/news/articleView.html?idxno=7005',KM='https://www.kmib.co.kr/article/20261002500562';
-  var TYPES={ai:{n:'AI 에이전트 추정 공격',c:'#e5252a'},api:{n:'API·웹 취약점 악용',c:'#085de7'},key:{n:'인증키·계정 탈취',c:'#5d92f4',d:1},ran:{n:'랜섬웨어',c:'#4a5568'},mal:{n:'악성코드 삽입',c:'#6b778c'},unk:{n:'수법 조사 중·미공개',c:'#8392ab',d:1}};
+  var TYPES={ai:{n:'AI 에이전트 추정 공격',c:'#e5252a'},api:{n:'API·웹 취약점 악용',c:'#085de7'},key:{n:'인증키·계정 탈취',c:'#3b73c9'},ran:{n:'랜섬웨어',c:'#3d4757'},mal:{n:'악성코드 삽입',c:'#566176'},unk:{n:'수법 조사 중·미공개',c:'#6b778c'}};
   var REG={'서울':[126.98,37.57],'부산':[129.07,35.18],'전남(나주)':[126.71,35.02],'세종':[127.29,36.48]};
-  var DATA={asOf:'2026-12-02',period:'2026.1.1 ~ 12.2',
+  var DATA={asOf:'2026-12-06',period:'2026.1.1 ~ 12.6',
     cases:[
       {d:'2026-01-10',n:'교원그룹',r:'서울',t:'ran',v:5540000,u:'명',note:'전 계열사 랜섬웨어, 중복 포함 시 약 960만',s:'지디넷코리아',url:'https://zdnet.co.kr/view/?no=20260708012913'},
       {d:'2026-05-19',n:'행안부 1365 자원봉사포털',r:'세종',t:'api',v:8785,u:'명',note:'관리자 페이지 취약점, 930명→8,785명 정정',s:'콕스뉴스',url:CX},
@@ -478,16 +516,21 @@ $(function(){
       {d:'2026-11-08',n:'과학기술인공제회',r:'서울',t:'api',v:200000,u:'건',note:'서버 취약점 악용, 암호화 주민번호 등 16종',s:'콕스뉴스',url:CX},
       {d:'2026-11-10',n:'중소기업중앙회(노란우산)',r:'서울',t:'unk',v:362000,u:'명',note:'홈페이지 해킹, 주민번호 앞자리·계좌 등',s:'콕스뉴스',url:CX},
       {d:'2026-11-17',n:'우체국(우정사업본부)',r:'세종',t:'unk',v:730000,u:'명',note:'당초 11만 명에서 73만여 명으로 확대',s:'머니투데이방송',url:'https://news.mtn.co.kr/article/2026113020363659809'},
-      {d:'2026-11-21',n:'삼성증권',r:'서울',t:'unk',v:8241,u:'명',note:'고객정보 유출(집계 사이트 기준)',s:'콕스뉴스',url:CX},
+      {d:'2026-11-21',n:'삼성증권',r:'서울',t:'unk',v:13895,u:'명',note:'고객의소리(VOC) 시스템 해킹, 재점검으로 8,241명→13,895명',s:'콕스뉴스',url:CX},
       {d:'2026-11-22',n:'한국전력공사',r:'전남(나주)',t:'unk',v:1520248,u:'명',note:'한전ON·전자조달 해킹, 계좌·카드번호 포함',s:'지디넷코리아',url:'https://zdnet.co.kr/view/?no=20261122191056'},
       {d:'2026-11-24',n:'한국투자저축은행',r:'서울',t:'unk',v:87000,u:'명',note:'고객정보 유출(집계 사이트 기준)',s:'콕스뉴스',url:CX},
       {d:'2026-11-27',n:'한국거래소',r:'부산',t:'mal',v:138,u:'명',note:'상장공시시스템 악성코드 삽입 확인',s:'뉴스토마토',url:'http://www.newstomato.com/ReadNews.aspx?no=1322330'},
       {d:'2026-11-27',n:'KT스카이라이프',r:'서울',t:'unk',v:70000,u:'건',note:'업무시스템 비인가 접근',s:'콕스뉴스',url:CX},
-      {d:'2026-12-01',n:'NH투자증권',r:'서울',t:'unk',v:5102,u:'명',note:'외부 비정상 접근, 임직원·협력사 정보 중심',s:'콕스뉴스',url:CX}
+      {d:'2026-12-01',n:'NH투자증권',r:'서울',t:'unk',v:7961,u:'명',note:'외부 비정상 접근, 고객 2,919명(계좌번호 포함)·임직원 등 5,042명',s:'콕스뉴스',url:CX},
+      {d:'2026-11-27',n:'굿닥(병원 예약)',r:'서울',t:'api',v:93332,u:'명',note:'병원 예약관리 API 인증 취약점, 이름·휴대폰·주소·접수내역',s:'콕스뉴스',url:CX},
+      {d:'2026-12-01',n:'중앙청과(가락시장)',r:'서울',t:'unk',v:4000,u:'건',note:'업무시스템 비인가 접근, 회원 이름·아이디·휴대폰',s:'콕스뉴스',url:CX},
+      {d:'2026-12-03',n:'웅진씽크빅',r:'서울',t:'unk',v:212,u:'건',note:'외부 공격, 약 7시간 응시 기록 조회. 자녀 이름·생년월일 포함(직원 37·고객 90·교사 85)',s:'아시아경제',url:'https://view.asiae.co.kr/article/2026120520064671026'},
+      {d:'2026-12-03',n:'11번가',r:'서울',t:'unk',v:7485,u:'명',note:'외부 비정상 접근, 대부분 판매자(이름·휴대폰·이메일), 12/5 공지',s:'SBS',url:'https://news.sbs.co.kr/news/endPage.do?news_id=N1008879150'},
+      {d:'2026-11-17',n:'컬리',r:'서울',t:'key',v:10900,u:'명',note:'인증정보 탈취 후 업무시스템 무단 접근, 큐레이터 1만 699명·임직원 199명·고객 2명',s:'인사이트',url:'https://www.insight.co.kr/news/583228'}
     ],
     pubYear:[['2021',22],['2022',23],['2023',41],['2024',104],['2025',128],['2026.6',164]],
     pubCause:[['업무 과실',94,'#5d92f4'],['해킹',44,'#09328d'],['고의 유출',1,'#8392ab']],
-    monthly:[1,4,2,0,3,5,3,6,12,46,31,1]
+    monthly:[1,4,2,0,3,5,3,6,13,47,38,6]
   };
 
   function loadData(cb){
@@ -539,7 +582,7 @@ $(function(){
       var x=X(ll[0]),y=Y(ll[1]);pos[name]={x:x,y:y};
       var c=el('circle',{'class':'mk',cx:x,cy:y,r:3});mg.appendChild(c);
       gsap.to(c,{attr:{r:4+Math.log10(o.v+1)*2.6},duration:.9,delay:first?.6:0});
-      var h=el('circle',{'class':'hit',cx:x,cy:y,r:18,tabindex:0,role:'button','aria-label':name+' 사고 '+o.n+'건, 사례 보기'});mg.appendChild(h);
+      var h=el('circle',{'class':'hit',cx:x,cy:y,r:18,tabindex:0,role:'button','aria-label':name+' 사고 '+o.n+'건: '+o.l.slice(0,5).map(function(c){return c.n}).join(', ')+(o.n>5?' 외':'')});mg.appendChild(h);
       $(h).on('mouseenter mousemove click',function(e){showTip(name,o,e)}).on('mouseleave blur',hideTip).on('focus',function(){var r=this.getBoundingClientRect();showTip(name,o,{clientX:r.right,clientY:r.top})}).on('keydown',function(e){if(e.key==='Escape')hideTip()});
       var t=el('text',{'class':'lbl',x:x+(name==='서울'?-8:12),y:y+(name==='서울'?-12:4),'text-anchor':name==='서울'?'end':'start'});
       t.textContent=name+' '+o.n+'건';mg.appendChild(t);
@@ -558,7 +601,7 @@ $(function(){
     // 월별 차트·프리셋·안내
     var m1=+rng.from.slice(5,7),m2=+rng.to.slice(5,7);
     $('#mo > div').each(function(i){$(this).toggleClass('off',i+1<m1||i+1>m2)});
-    $('.pre button').each(function(){var m=$(this).data('a')===rng.from&&$(this).data('b')===rng.to;$(this).toggleClass('on',m).attr('aria-pressed',String(m))});
+    $('#flt .pre button').each(function(){var m=$(this).data('a')===rng.from&&$(this).data('b')===rng.to;$(this).toggleClass('on',m).attr('aria-pressed',String(m))});
     $('#fstat').removeClass('err').text(cs.length?rng.from+' ~ '+rng.to+' · 수록 사례 '+cs.length+'건':'선택한 기간에 수록된 사례가 없습니다.');
     gsap.from('#cases li',{x:-14,opacity:0,duration:.35,stagger:first?.07:.025,delay:first?.5:0});
   }
@@ -575,7 +618,7 @@ $(function(){
     $('#d1,#d2').attr({min:'2026-01-01',max:D.asOf});
     $('#flt').on('submit',function(e){e.preventDefault()});
     $('#d1,#d2').on('change',function(){setRange($('#d1').val(),$('#d2').val())});
-    $('.pre').on('click','button',function(){setRange($(this).data('a'),$(this).data('b'))});
+    $('#flt .pre').on('click','button',function(){setRange($(this).data('a'),$(this).data('b'))});
     $('#dreset').on('click',function(){setRange('2026-01-01',D.asOf)});
     rng={from:'2026-01-01',to:D.asOf};
     apply(true);
@@ -632,6 +675,8 @@ $(function(){
 
   var RMD={
     law:[
+      {t:'소송 예정',c:'#085de7',n:'한국전력 (152만 명 유출)',f:'법무법인 지음, 12월 둘째 주 1차 소송 제기 예정',d:'약 2주간 피해자를 모집한 뒤 1차 소송을 내고, 참여자가 늘면 규모를 키울 계획입니다. 한전은 소송·분쟁조정이 접수되면 절차에 따라 대응하겠다고 했지만 자체 보상안은 밝히지 않았습니다.',dt:'2026.11 ~ 12월 둘째 주',s:'메가경제',u:'https://megaeconomy.co.kr/news/newsview.php?ncode=1065570425662285'},
+      {t:'집단소송',c:'#085de7',n:'신한은행 (약 2만 5천 명 유출)',f:'원고 모집 중 · 1인당 10만~30만 원 청구 검토',d:'법무법인 세담이 유출 통지를 받은 고객을 대상으로 원고를 모집했고, 참가비 1만 원과 성과보수 10%가 안내됐습니다. 은행은 손해가 생기면 전액 보상하겠다고 밝혔습니다.',dt:'2026.10.07 모집 시작',s:'산경일보',u:'https://www.sankyungilbo.com/news/articleView.html?idxno=534235'},
       {t:'집단소송',c:'#085de7',n:'쿠팡 (약 3,370만 명 유출)',f:'위자료 1인당 30만 원 청구',d:'2025년 12월 첫 소장이 접수된 뒤 여러 건의 소송이 법원에 접수돼 1심이 진행 중입니다.',dt:'2025.12 ~ 진행 중',s:'아시아경제',u:'https://view.asiae.co.kr/article/2026091401365423061'},
       {t:'집단소송',c:'#085de7',n:'티빙 (3,954만 계정 유출)',f:'약 14만 명 참여 · 청구액 약 420억 원',d:'한 법무법인이 모집한 소송에 약 14만 명이 참여했고, 1인당 30만 원씩 손해배상을 청구했습니다.',dt:'2026.09 보도',s:'SEN',u:'https://www.sentv.co.kr/article/view/sentv202609100116'},
       {t:'집단소송',c:'#085de7',n:'듀오 (정회원 42만 7,464명 유출)',f:'피해자 46명 · 1인당 100만 원 청구',d:'법무법인 LKB평산이 서울중앙지법에 소송을 냈습니다. 혼인경력 등 민감한 정보가 포함돼 통상 청구액(10만~50만 원)보다 높게 청구했습니다.',dt:'2026.05.06 제기',s:'더시사법률',u:'https://www.tsisalaw.com/news/article.html?no=29321'},
@@ -641,12 +686,14 @@ $(function(){
       {t:'판결',c:'#4a5568',n:'모두투어',f:'항소심 위자료 10만 원',d:'서울중앙지법 항소심이 유출 피해자에게 위자료 10만 원을 지급하라고 판결했습니다. 대규모 유출 사고에서 10만 원 배상이 흔하다는 지적이 나옵니다.',dt:'2026.05.15 판결',s:'네이트뉴스',u:'https://m.news.nate.com/view/20260519n33162'}
     ],
     pay:[
+      {t:'적립금',c:'#085de7',n:'컬리 (큐레이터 등 1만 900명)',f:'큐레이터 5만~15만 원 상당 · 실제 피해 시 전액',d:'외부 공격자가 인증정보를 탈취해 업무 시스템에 접근한 사고입니다. 유출 범위에 따라 큐레이터에게 5만~15만 원 상당을 보상하고, 실제 피해가 생기면 전액 보상하겠다고 밝혔습니다.',dt:'2026.11.20 ~ 23',s:'바이라인네트워크',u:'https://byline.network/?p=9004111222628764'},
+      {t:'전액 보상 약속',c:'#09328d',n:'신한은행',f:'손해 발생 시 전액 보상',d:'은행장이 사과문에서 손해가 생기면 전액 보상하겠다고 밝혔지만, 피해 인정 범위와 신청 절차는 아직 확정되지 않았다는 지적이 나옵니다.',dt:'2026.10',s:'이데일리',u:'https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=05061046645610624'},
       {t:'구매이용권',c:'#09328d',n:'쿠팡',f:'1인당 5만 원 · 총 1조 6,850억 원 규모',d:'유출 통지를 받은 약 3,370만 계정(탈퇴 고객 포함)에 전 상품 5천 원, 쿠팡이츠 5천 원, 트래블 2만 원, 알럭스 2만 원 이용권을 지급했습니다. 현금이 아니라는 점이 논란이었습니다.',dt:'2025.12.29 발표 · 2026.01.15부터 지급',s:'쿠팡 뉴스룸',u:'https://news.coupang.com/archives/58960/'},
       {t:'패키지',c:'#085de7',n:'티빙',f:'체감가치 약 2만 원 · 직접 신청',d:'5천 원 포인트, 웨이브 광고형 1개월 또는 CGV 5천 원 쿠폰, 3개월 프리미엄 시청환경, 1년 해킹·피싱 안심보험을 제공합니다. 9월 7~30일에 직접 신청해야 했고 탈퇴 회원은 재가입이 필요했습니다.',dt:'2026.09 발표',s:'뉴스1(다음)',u:'https://v.daum.net/v/7NTSJc6bty'},
       {t:'포인트',c:'#085de7',n:'강남언니',f:'국내 피해자 1인당 5만 원 상당 포인트',d:'약 22만 명 유출 사고 이후 국내 피해자에게 1인당 5만 원 상당의 포인트를 지급하기로 했습니다.',dt:'2026.09.08',s:'지디넷코리아',u:'https://zdnet.co.kr/view/?no=20260908234128'},
       {t:'요금·데이터',c:'#4a5568',n:'SK텔레콤',f:'요금 50% 할인 · 신청 없이 자동 적용',d:'자체 보상으로 통신요금 할인과 추가 데이터를 적용했습니다. 이후 소비자분쟁조정위원회가 10만 원 상당 혜택을 권고했지만 SKT는 불수용 의견서를 냈습니다.',dt:'2025 ~ 2026.01',s:'뉴시스',u:'https://www.newsis.com/view/NISX20260130_0003497306'},
       {t:'데이터·보험',c:'#4a5568',n:'KT',f:'데이터 6개월 + 금융범죄 보험 2년',d:'대상 고객에게 6개월간 매월 데이터 100GB를 자동 제공하고, 2년간 금융범죄 피해보상 보험을 제공했습니다.',dt:'2025 ~ 2026',s:'SEN',u:'https://www.sentv.co.kr/article/view/sentv202609100116'},
-      {t:'참고',c:'#4a5568',n:'법원·조정 기준은 얼마?',f:'판결은 대체로 1인당 10만 원 안팎',d:'2014년 카드3사 사태 등에서 위자료 10만 원이 인정됐고, 분쟁조정위원회는 SKT에 30만 원을 권고했습니다. 법정손해배상은 최대 300만 원까지 청구할 수 있습니다.',dt:'2026 보도 기준',s:'네이트뉴스',u:'https://m.news.nate.com/view/20260519n33162'}
+      {t:'참고',c:'#4a5568',n:'법원·조정 기준은 얼마?',f:'판결은 대체로 1인당 10만 원 안팎',d:'2014년 카드3사 사태 등에서 위자료 10만 원이 인정됐고, 분쟁조정위원회는 SKT에 30만 원을 권고했습니다. 법정손해배상은 최대 300만 원, 고의·중대한 과실에 실제 피해가 있으면 손해액의 최대 5배까지 청구할 수 있습니다.',dt:'2026 보도 기준',s:'네이트뉴스',u:'https://m.news.nate.com/view/20260519n33162'}
     ]};
   function slider(sel){
     var $s=$(sel),t=$s.find('.track')[0],$n=$s.find('.rs-n'),$p=$s.find('.prev'),$x=$s.find('.next');
@@ -699,13 +746,16 @@ $(function(){
     var L='<div class="wc"><b class="cd k"></b><b class="cd k"></b><b class="cd k r"></b><b class="cd tall"></b></div>',
     C='<div class="wc"><svg viewBox="0 0 400 590"><path class="land" d="'+d+'"/></svg><i class="bk"></i><i class="bk"></i></div>',
     R='<div class="wc"><i class="bk m" style="width:90%"></i><i class="bk r" style="width:70%"></i><i class="bk a" style="width:55%"></i><i class="bk" style="width:40%"></i><b class="cd tall"></b></div>';
-    return '<div class="wf"><div class="w-h"><i class="bk r" style="width:34%"></i><span><i class="bk"></i><i class="bk"></i></span></div><div class="'+(three?'g3':'g1')+'">'+(three?L+C+R:C+L+R)+'</div></div>'}
+    return '<div class="wf"><div class="w-h"><i class="bk r" style="width:34%"></i><span><i class="bk"></i><i class="bk"></i></span></div><div class="w-s"><i class="bk"></i><i class="bk"></i><i class="bk a"></i><i class="bk"></i></div><div class="'+(three?'g3':'g1')+'">'+(three?L+C+R:C+L+R)+'</div></div>'}
+  function wfR(){var R='<div class="rail"><b class="cd"></b><b class="cd"></b><b class="cd half"></b></div>';
+    return '<div class="wf"><div class="w-h"><i class="bk r" style="width:34%"></i><span><i class="bk"></i><i class="bk"></i></span></div><i class="bk big" style="width:60%"></i><i class="bk m" style="width:30%"></i>'+R+'<i class="bk m" style="width:30%"></i>'+R+'<div class="stp"><i class="bk a"></i><i class="bk"></i><i class="bk"></i><i class="bk"></i></div><b class="cd tall"></b></div>'}
   function renderStyle(){
     $('#cm').html([['강조','#09328d','핵심 수치·선택 상태'],['메인','#085de7','마커·그래프·링크'],['서브 1·2','#5d92f4','보조 그래프·구분선'],['배경','#ffffff','페이지·패널 바탕'],['본문 글자','#333333','제목·본문']].map(function(c){return chip(c[0],c[1],c[2],1)}).join(''));
     $('#co').html([['포인트','#e5252a','“개인정보 유출사고”, AI 에이전트 추정'],['보조 글자','#666666','설명·주석'],['테두리','#d5deee','패널·구분선'],['연한 면','#f3f7fe','카드 바탕']].map(function(c){return chip(c[0],c[1],c[2])}).join(''));
     $('#ct').html($.map(TYPES,function(T){return chip(T.n,T.c,'해킹 유형 구분')}).join(''));
     $('#wf1').html('<div class="dev pc" role="img" aria-label="홈 화면 구성도(PC)">'+wfH('g3')+'</div>');$('#wf2').html('<div class="dev tab" role="img" aria-label="홈 화면 구성도(태블릿)">'+wfH('g1')+'</div>');
     $('#wf3').html('<div class="dev pc" role="img" aria-label="현황판 화면 구성도(PC)">'+wfD(1)+'</div>');$('#wf4').html('<div class="dev mob" role="img" aria-label="현황판 화면 구성도(모바일)">'+wfD(0)+'</div>');
+    $('#wf5').html('<div class="dev pc" role="img" aria-label="소송·보상 화면 구성도(PC)">'+wfR()+'</div>');$('#wf6').html('<div class="dev mob" role="img" aria-label="소송·보상 화면 구성도(모바일)">'+wfR()+'</div>');
   }
   function go(){
     var h=(location.hash||'#home').slice(1);if(!VIEWS[h])h='home';
