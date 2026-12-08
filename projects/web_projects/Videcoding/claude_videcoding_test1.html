@@ -293,7 +293,7 @@ button:disabled{opacity:.4;cursor:default}
    <div class="stat"><b id="st3" data-v="25">0</b><span>현황판 수록 사례(건)</span></div>
   </div>
   <div class="cta"><a class="btn p" href="#dashboard">현황판 보기</a><a class="btn o" href="#remedy">소송·보상 사례 보기</a><a class="btn o" href="#style">스타일 가이드 보기</a></div>
-  <p class="note">※ 공개된 보도·기관 발표를 정리한 것이며 확정된 수사 결과가 아닙니다. 출처: 개인정보보호위원회 발표 인용(<a href="https://www.coxnews.co.kr/news/articleView.html?idxno=7005" target="_blank" rel="noopener noreferrer">콕스뉴스<span class="sr"> (새 창)</span></a>, 12/4 기준)</p>
+  <p class="note">※ 공개된 보도·기관 발표를 정리한 것이며 확정된 수사 결과가 아닙니다. 출처: 개인정보보호위원회 발표 인용(<a href="https://www.coxnews.co.kr/news/articleView.html?idxno=7005" target="_blank" rel="noopener noreferrer">콕스뉴스<span class="sr"> (새 창)</span></a>, 12/7 기준)</p>
  </div></div>
 </section>
 
@@ -323,7 +323,7 @@ button:disabled{opacity:.4;cursor:default}
     <p style="font-size:1rem">흩어진 정보를 하나의 화면으로 정리합니다.</p></div>
    <div class="ty"><span>페이지 제목 · 24px · Bold · #333</span><p style="font-size:1.5rem;font-weight:700">AI 해킹 <em>개인정보 유출사고</em> 현황판</p></div>
    <div class="ty"><span>패널 제목 · 16px · Bold · #333</span><p style="font-size:1rem;font-weight:700">해킹 유형별 현황</p></div>
-   <div class="ty"><span>핵심 수치 · 32px · Bold · #09328d</span><p style="font-size:2rem;font-weight:700;color:var(--accent)">32,022,717</p></div>
+   <div class="ty"><span>핵심 수치 · 32px · Bold · #09328d</span><p style="font-size:2rem;font-weight:700;color:var(--accent)">32,189,860</p></div>
    <div class="ty"><span>본문 · 13~14px · Regular · #666</span><p class="gp">사례별 보도 수치를 발생일 순으로 누적한 합계입니다.</p></div>
    <div class="ty"><span>주석 · 12px · Regular · #666</span><p class="note">※ 수치는 보도 시점 기준이며 변동될 수 있습니다.</p></div></div>
   <div class="sgs"><div class="sh"><h2>Main</h2><span>홈 · 풀화면 소개</span></div>
@@ -430,18 +430,18 @@ button:disabled{opacity:.4;cursor:default}
 <form class="flt" id="flt" aria-label="사고 발생 기간 선택">
  <fieldset><legend>사고 발생 기간 선택</legend>
   <div class="frow">
-   <label>시작일 <input type="date" id="d1" value="2026-01-01" min="2026-01-01" max="2026-12-06"></label>
+   <label>시작일 <input type="date" id="d1" value="2026-01-01" min="2026-01-01" max="2026-12-07"></label>
    <span aria-hidden="true">~</span>
-   <label>종료일 <input type="date" id="d2" value="2026-12-06" min="2026-01-01" max="2026-12-06"></label>
+   <label>종료일 <input type="date" id="d2" value="2026-12-07" min="2026-01-01" max="2026-12-07"></label>
    <button type="button" id="dreset">초기화</button>
   </div>
   <div class="pre" role="group" aria-label="기간 바로 선택">
-   <button type="button" data-a="2026-01-01" data-b="2026-12-06" aria-pressed="true" class="on">전체</button>
+   <button type="button" data-a="2026-01-01" data-b="2026-12-07" aria-pressed="true" class="on">전체</button>
    <button type="button" data-a="2026-01-01" data-b="2026-03-31" aria-pressed="false">1분기</button>
    <button type="button" data-a="2026-04-01" data-b="2026-06-30" aria-pressed="false">2분기</button>
    <button type="button" data-a="2026-07-01" data-b="2026-09-30" aria-pressed="false">3분기</button>
-   <button type="button" data-a="2026-10-01" data-b="2026-12-06" aria-pressed="false">4분기</button>
-   <button type="button" data-a="2026-11-07" data-b="2026-12-06" aria-pressed="false">최근 30일</button>
+   <button type="button" data-a="2026-10-01" data-b="2026-12-07" aria-pressed="false">4분기</button>
+   <button type="button" data-a="2026-11-08" data-b="2026-12-07" aria-pressed="false">최근 30일</button>
   </div>
  </fieldset>
  <p id="fstat" class="note" role="status" aria-live="polite"></p>
@@ -458,7 +458,7 @@ button:disabled{opacity:.4;cursor:default}
     <div class="panel">
       <h2>월별 주요 사고 기록 (2026)</h2>
       <div class="yr" id="mo"></div>
-      <p class="note">콕스뉴스 자체 집계 128건(12/4 기준, <a href="https://www.coxnews.co.kr/news/articleView.html?idxno=7005" target="_blank" rel="noopener noreferrer">출처<span class="sr"> (새 창)</span></a>). 개인정보위에 따르면 올해 1~10월 유출신고는 1,019건으로 작년 전체(447건)의 2배를 넘었습니다. 선택한 기간 밖의 달은 흐리게 표시됩니다.</p>
+      <p class="note">콕스뉴스 자체 집계 145건(12/7 기준, <a href="https://www.coxnews.co.kr/news/articleView.html?idxno=7005" target="_blank" rel="noopener noreferrer">출처<span class="sr"> (새 창)</span></a>). 개인정보위에 따르면 올해 1~10월 유출신고는 1,019건으로 작년 전체(447건)의 2배를 넘었습니다. 선택한 기간 밖의 달은 흐리게 표시됩니다.</p>
     </div>
     <div class="panel">
       <h2>개인정보 유출 공공기관 수</h2>
@@ -493,7 +493,7 @@ button:disabled{opacity:.4;cursor:default}
   <div class="sg" id="sg"></div>
   <p class="note">“전문가 제언”은 보도된 전문가 발언, “일반 수칙”은 통용되는 보안 권고, “사례 기반”은 위 사고 사례에서 도출한 조치입니다. 개별 상황에 대한 보안·법률 자문이 아닙니다.</p>
 </section>
-<p class="foot"><span>기간: 2026.1.1~12.6 · 2026년에 발생한 주요 해킹 사고 기준(2025년 이전 발생·업무 과실 유출 제외)</span><span>출처는 각 사례의 링크 참조 · 수치는 보도 시점 기준이며 변동될 수 있습니다.</span></p>
+<p class="foot"><span>기간: 2026.1.1~12.7 · 2026년에 발생한 주요 해킹 사고 기준(2025년 이전 발생·업무 과실 유출 제외)</span><span>출처는 각 사례의 링크 참조 · 수치는 보도 시점 기준이며 변동될 수 있습니다.</span></p>
 </div>
 </main>
 <footer class="site-foot"><p>Copyright ©itisit2022. <span id="cy">2026</span> All rights reserved.</p></footer>
@@ -506,7 +506,7 @@ $(function(){
   var CX='https://www.coxnews.co.kr/news/articleView.html?idxno=7005',KM='https://www.kmib.co.kr/article/20261002500562';
   var TYPES={ai:{n:'AI 에이전트 추정 공격',c:'#e5252a'},api:{n:'API·웹 취약점 악용',c:'#085de7'},key:{n:'인증키·계정 탈취',c:'#3b73c9'},ran:{n:'랜섬웨어',c:'#3d4757'},mal:{n:'악성코드 삽입',c:'#566176'},unk:{n:'수법 조사 중·미공개',c:'#6b778c'}};
   var REG={'서울':[126.98,37.57],'부산':[129.07,35.18],'전남(나주)':[126.71,35.02],'세종':[127.29,36.48]};
-  var DATA={asOf:'2026-12-06',period:'2026.1.1 ~ 12.6',
+  var DATA={asOf:'2026-12-07',period:'2026.1.1 ~ 12.7',
     cases:[
       {d:'2026-01-10',n:'교원그룹',r:'서울',t:'ran',v:5540000,u:'명',note:'전 계열사 랜섬웨어, 중복 포함 시 약 960만',s:'지디넷코리아',url:'https://zdnet.co.kr/view/?no=20260708012913'},
       {d:'2026-05-19',n:'행안부 1365 자원봉사포털',r:'세종',t:'api',v:8785,u:'명',note:'관리자 페이지 취약점, 930명→8,785명 정정',s:'콕스뉴스',url:CX},
@@ -537,11 +537,14 @@ $(function(){
       {d:'2026-12-01',n:'중앙청과(가락시장)',r:'서울',t:'unk',v:4000,u:'건',note:'업무시스템 비인가 접근, 회원 이름·아이디·휴대폰',s:'콕스뉴스',url:CX},
       {d:'2026-12-03',n:'웅진씽크빅',r:'서울',t:'unk',v:212,u:'건',note:'외부 공격, 약 7시간 응시 기록 조회. 자녀 이름·생년월일 포함(직원 37·고객 90·교사 85)',s:'아시아경제',url:'https://view.asiae.co.kr/article/2026120520064671026'},
       {d:'2026-12-03',n:'11번가',r:'서울',t:'unk',v:7485,u:'명',note:'외부 비정상 접근, 대부분 판매자(이름·휴대폰·이메일), 12/5 공지',s:'SBS',url:'https://news.sbs.co.kr/news/endPage.do?news_id=N1008879150'},
-      {d:'2026-11-17',n:'컬리',r:'서울',t:'key',v:10900,u:'명',note:'인증정보 탈취 후 업무시스템 무단 접근, 큐레이터 1만 699명·임직원 199명·고객 2명',s:'인사이트',url:'https://www.insight.co.kr/news/583228'}
+      {d:'2026-11-17',n:'컬리',r:'서울',t:'key',v:10900,u:'명',note:'인증정보 탈취 후 업무시스템 무단 접근, 큐레이터 1만 699명·임직원 199명·고객 2명',s:'인사이트',url:'https://www.insight.co.kr/news/583228'},
+      {d:'2026-12-03',n:'한국산업은행',r:'서울',t:'unk',v:216,u:'명',note:'퇴직연금·뱅킹 사이트 해킹, 주민번호·계좌번호 등 13개 항목(잠정, 12/7 공지)',s:'톱스타뉴스',url:'https://www.topstarnews.net/news/articleView.html?idxno=16295603'},
+      {d:'2026-12-04',n:'공소청',r:'서울',t:'unk',v:13927,u:'명',note:'직원 전용 복지사이트 외부 비정상 접근, 이름·소속·직급·전현직 여부',s:'뉴스핌',url:'https://www.newspim.com/news/view/20261207000975'},
+      {d:'2026-12-04',n:'LF몰',r:'서울',t:'unk',v:153000,u:'명',note:'외부 비인가 접근, 아이디·암호화 비밀번호·이름·생년월일·휴대폰 등 7개 항목(약 15만 3천 명 보도)',s:'보안뉴스',url:'https://www.boannews.com/news/articleView.html?idxno=147825'}
     ],
     pubYear:[['2021',22],['2022',23],['2023',41],['2024',104],['2025',128],['2026.6',164]],
     pubCause:[['업무 과실',94,'#5d92f4'],['해킹',44,'#09328d'],['고의 유출',1,'#8392ab']],
-    monthly:[1,4,2,0,3,5,3,6,13,47,38,6]
+    monthly:[1,4,2,0,3,5,3,6,13,47,47,14]
   };
 
   function loadData(cb){
@@ -690,7 +693,7 @@ $(function(){
       {t:'집단소송',c:'#085de7',n:'신한은행 (약 2만 5천 명 유출)',f:'원고 모집 중 · 1인당 10만~30만 원 청구 검토',d:'법무법인 세담이 유출 통지를 받은 고객을 대상으로 원고를 모집했고, 참가비 1만 원과 성과보수 10%가 안내됐습니다. 은행은 손해가 생기면 전액 보상하겠다고 밝혔습니다.',dt:'2026.10.07 모집 시작',s:'산경일보',u:'https://www.sankyungilbo.com/news/articleView.html?idxno=534235'},
       {t:'집단소송',c:'#085de7',n:'쿠팡 (약 3,367만 명 유출)',f:'2025년 12월 첫 소장 접수 · 1심 진행 중',d:'첫 소장이 접수된 뒤 최근까지 여러 건의 소장이 법원에 접수돼 1심 재판이 진행 중입니다.',dt:'2025.12 ~ (2026.09 보도 기준)',s:'아시아경제',u:'https://view.asiae.co.kr/article/2026091401365423061'},
       {t:'집단소송',c:'#085de7',n:'티빙 (3,954만 계정 유출)',f:'약 14만 명 참여 · 청구액 약 420억 원',d:'한 법무법인이 모집한 소송에 약 14만 명이 참여했고, 1인당 30만 원씩 손해배상을 청구했습니다.',dt:'2026.09 보도',s:'SEN',u:'https://www.sentv.co.kr/article/view/sentv202609100116'},
-      {t:'집단소송',c:'#085de7',n:'듀오 (정회원 42만 7,464명 유출)',f:'피해자 46명 · 1인당 100만 원 청구',d:'법무법인 LKB평산이 서울중앙지법에 소송을 냈습니다. 혼인경력 등 민감한 정보가 포함돼 통상 청구액(10만~50만 원)보다 높게 청구했습니다.',dt:'2026.05.06 제기',s:'더시사법률',u:'https://www.tsisalaw.com/news/article.html?no=29321'},
+      {t:'집단소송',c:'#085de7',n:'듀오 (정회원 42만 7,464명 유출)',f:'원고 1,072명으로 확대 · 1인당 100만 원 청구',d:'법무법인 LKB평산이 서울중앙지법에 낸 소송은 1차 46명으로 시작해 3차 소장까지 1,072명이 참여했습니다. 법원은 1차 소송을 조정에 회부했습니다. 혼인경력 등 민감정보가 유출돼 통상 청구액(10만~50만 원)보다 높게 청구했습니다.',dt:'2026.05.06 제기 · 06.16 기준',s:'세계일보',u:'https://m.segye.com/view/20260616510404'},
       {t:'집단소송',c:'#085de7',n:'강남언니 (약 22만 명 유출)',f:'법무법인 세담, 집단소송 착수',d:'시술명·의사명·결제 내역까지 유출된 사고로, 법무법인이 집단소송에 착수했습니다.',dt:'2026.09.11',s:'서울신문',u:'https://m.seoul.co.kr/news/economy/2026/09/11/20260911500248'},
       {t:'분쟁조정',c:'#09328d',n:'SK텔레콤 (유심정보 유출)',f:'신청자 3,998명 · 1인당 30만 원 조정안',d:'개인정보분쟁조정위원회가 1인당 30만 원 배상을 권고했지만 SKT는 수락하지 않기로 했고, 피해자들은 민사소송을 이어갔습니다.',dt:'2025.11.03 결정',s:'SBS Biz',u:'https://biz.sbs.co.kr/amp/article/20000273566'},
       {t:'판결',c:'#4a5568',n:'해피캠퍼스 (40만 3,298명 유출)',f:'대법원: 정신적 손해 없으면 면책 가능',d:'이메일과 암호화된 비밀번호가 유출된 사건에서 대법원이 원고 패소를 확정했습니다. 기업이 위자료로 배상할 만한 정신적 손해가 없음을 증명하면 법정손해배상 책임을 면할 수 있다는 취지입니다.',dt:'2025.12.04 확정 · 2026.01.14 보도',s:'네이트뉴스',u:'https://news.nate.com/view/20260114n32375'},
